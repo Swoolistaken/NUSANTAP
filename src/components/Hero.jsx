@@ -2,6 +2,8 @@ import React from "react";
 import Italian from "../assets/Logo/Italian.png";
 import Button from "./Button";
 import Card from "./Card";
+import image from '../assets/Logo/image.png'
+
 function Hero() {
   return (
     <div>

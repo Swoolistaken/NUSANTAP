@@ -7,9 +7,9 @@ import { FaMapMarkerAlt } from "react-icons/fa";
 import Button from "./Button";
 function About() {
   return (
-    <div className="mt-[500px] flex  bg-[#F9F9F7] gap-[190px]">
+    <div className="mt-[500px] flex justify-center bg-[#F9F9F7] gap-[190px]">
       <div className=" flex h-[856px] bg-[#F9F9F7]">
-        <div className="h-[649px] w-[615px] ml-[152px] mt-[60px] relative ">
+        <div className="h-[649px] w-[615px]  mt-[60px] relative ">
           <div
             className="flex justify-end items-end h-[599px] w-[566px] rounded-[12px] ml-1 bg-cover bg-center"
             style={{ backgroundImage: ` url(${image11})` }}
