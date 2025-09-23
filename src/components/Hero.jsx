@@ -42,7 +42,7 @@ function Hero() {
         </div>
                 <div className=" mt-[400px] flex justify-center gap-[24px] font-DMsans  text-[#2C2F24]">
                     <div>
-                        <Card className="bg-white justify-center text-center">
+                        <Card className="bg-white justify-center text-center w-[362px] h-[362px]">
                                 <h1 className="text-[96px] font-bold">
                                    200
                                 </h1>
@@ -53,7 +53,7 @@ function Hero() {
                     </div>
                     
                     <div>
-                          <Card className="bg-white justify-center text-center">
+                          <Card className="bg-white justify-center text-center w-[362px] h-[362px]">
                                 <h1 className="text-[96px] font-bold">
                                     123,456
                                 </h1>
@@ -64,7 +64,7 @@ function Hero() {
                     </div>
                     
                     <div>
-                          <Card className="bg-white justify-center text-center">
+                          <Card className="bg-white justify-center text-center w-[362px] h-[362px]">
                                 <h1 className="text-[96px] font-bold">
                                     1,234
                                 </h1>

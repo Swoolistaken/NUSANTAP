@@ -22,7 +22,7 @@ function Services() {
                                     <div className='flex gap-[20px]'>
                                             <img src={image} alt="" className='w-[70px] h-[70px] rounded-full'/>
                                             <div className='gap-3 mt-2'>
-                                                        <h6 className='font-bold text-[16px]'>JI JI JI</h6>
+                                                        <h6 className='font-bold text-[16px]'>Anno</h6>
                                                         <p>Where</p>
                                             </div>
                                     </div>
@@ -43,7 +43,7 @@ function Services() {
                                     <div className='flex gap-[20px]'>
                                             <img src={image} alt="" className='w-[70px] h-[70px] rounded-full'/>
                                             <div className='gap-3 mt-2'>
-                                                        <h6 className='font-bold text-[16px]'>JI JI JI</h6>
+                                                        <h6 className='font-bold text-[16px]'>Akbar</h6>
                                                         <p>Where</p>
                                             </div>
                                     </div>
@@ -64,7 +64,7 @@ function Services() {
                                     <div className='flex gap-[20px]'>
                                             <img src={image} alt="" className='w-[70px] h-[70px] rounded-full'/>
                                             <div className='gap-3 mt-2'>
-                                                        <h6 className='font-bold text-[16px]'>JI JI JI</h6>
+                                                        <h6 className='font-bold text-[16px]'>Adi</h6>
                                                         <p>Where</p>
                                             </div>
                                     </div>
